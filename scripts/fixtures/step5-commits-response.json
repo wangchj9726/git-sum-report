@@ -1,0 +1,77 @@
+{
+  "start": "2026-06-01",
+  "end": "2026-06-30",
+  "totalCount": 7,
+  "truncated": false,
+  "repositories": [
+    {
+      "repository": "wangchj9726/ai_news_digest",
+      "dates": [
+        {
+          "date": "2026-06-06",
+          "commits": [
+            {
+              "sha": "44be35e4e284c7494dcba298673f7f559c426b25",
+              "message": "initial ai_news_digest project",
+              "authorDate": "2026-06-06T10:30:41.000-05:00",
+              "url": "https://github.com/wangchj9726/ai_news_digest/commit/44be35e4e284c7494dcba298673f7f559c426b25",
+              "repository": "wangchj9726/ai_news_digest"
+            },
+            {
+              "sha": "ef1da78493c2fff2cac6c204f364911908ef8195",
+              "message": "add cron test log",
+              "authorDate": "2026-06-06T12:07:11.000-05:00",
+              "url": "https://github.com/wangchj9726/ai_news_digest/commit/ef1da78493c2fff2cac6c204f364911908ef8195",
+              "repository": "wangchj9726/ai_news_digest"
+            },
+            {
+              "sha": "a9415afb0ea02cf9a7171a3349f0a34a028a1e6b",
+              "message": "add email test log",
+              "authorDate": "2026-06-06T12:56:39.000-05:00",
+              "url": "https://github.com/wangchj9726/ai_news_digest/commit/a9415afb0ea02cf9a7171a3349f0a34a028a1e6b",
+              "repository": "wangchj9726/ai_news_digest"
+            },
+            {
+              "sha": "f53e1c1faaa697fa32cc1d6eafcf1d81429e4ae0",
+              "message": "conflict A changes first log",
+              "authorDate": "2026-06-06T13:23:21.000-05:00",
+              "url": "https://github.com/wangchj9726/ai_news_digest/commit/f53e1c1faaa697fa32cc1d6eafcf1d81429e4ae0",
+              "repository": "wangchj9726/ai_news_digest"
+            },
+            {
+              "sha": "8d324ddba7299c50eb9939b119436d801eecc3a1",
+              "message": "conflict B changes first log",
+              "authorDate": "2026-06-06T13:24:43.000-05:00",
+              "url": "https://github.com/wangchj9726/ai_news_digest/commit/8d324ddba7299c50eb9939b119436d801eecc3a1",
+              "repository": "wangchj9726/ai_news_digest"
+            },
+            {
+              "sha": "9f5a95e6ab88004cd687717f2c088f06b0d7a7de",
+              "message": "resolve conflict between A and B logs",
+              "authorDate": "2026-06-06T13:31:01.000-05:00",
+              "url": "https://github.com/wangchj9726/ai_news_digest/commit/9f5a95e6ab88004cd687717f2c088f06b0d7a7de",
+              "repository": "wangchj9726/ai_news_digest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "repository": "wangchj9726/taishan-tour",
+      "dates": [
+        {
+          "date": "2026-06-27",
+          "commits": [
+            {
+              "sha": "0df22bc9f835bbb1ac2dbe88b08eee4633b87708",
+              "message": "Initial commit: Mount Tai tourism website",
+              "authorDate": "2026-06-27T14:33:51.000-05:00",
+              "url": "https://github.com/wangchj9726/taishan-tour/commit/0df22bc9f835bbb1ac2dbe88b08eee4633b87708",
+              "repository": "wangchj9726/taishan-tour"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
